@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hola, soy Juan David Onofre Mendoza 👋
 
-<!--
-**juan-onofre/juan-onofre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de segundo semestre de **Ingeniería en Analítica de Datos** en **Unicervantes** (promedio 4.3/5.0) e integrante del **Semillero de Investigación en Analítica de Datos**.
 
-Here are some ideas to get you started:
+## 🛠️ Herramientas y tecnologías
+* **Lenguajes y análisis:** Python (`pandas`, `matplotlib`), SQL, Microsoft Excel
+* **Entorno y control de versiones:** Git, GitHub, Visual Studio Code
+* **Enfoque complementario:** Fundamentos de IA y ciberseguridad
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Proyecto destacado
+* **[Sales Analytics](https://github.com/juan-onofre/sales-analytics.):** Análisis de datos de ventas de productos tecnológicos con `pandas`, cálculo de ingresos, ganancias y agrupaciones, y generación de gráficas con `matplotlib`.
+
+## 📫 Contacto
+* 📧 Correo: juan.onofremendoza2008@gmail.com
